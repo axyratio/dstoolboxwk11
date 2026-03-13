@@ -1,0 +1,13 @@
+django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+psycopg2-binary
+pgvector
+ollama
+pypdf
+python-docx
+numpy
+gunicorn
+uvicorn
+faker

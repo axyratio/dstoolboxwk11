@@ -1,0 +1,8 @@
+from django.urls import include, path
+from rest_framework.routers import DefaultRouter
+from events.views import EventViewSet, RegistrationViewSet
+
+router = DefaultRouter()
+router.register(r"events",        EventViewSet,        basename="event")
+router.register(r"registrations", RegistrationViewSet, basename="registration")
+urlpatterns = [path("", include(router.urls))]

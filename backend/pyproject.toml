@@ -1,0 +1,21 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=5.0",
+    "django-cors-headers>=4.9.0",
+    "djangorestframework>=3.16.1",
+    "djangorestframework-simplejwt>=5.5.1",
+    "faker>=40.11.0",
+    "gunicorn>=25.1.0",
+    "numpy>=2.4.3",
+    "ollama>=0.6.1",
+    "pgvector>=0.4.2",
+    "psycopg2-binary>=2.9.11",
+    "pypdf>=6.8.0",
+    "python-docx>=1.2.0",
+    "uvicorn>=0.41.0",
+]
